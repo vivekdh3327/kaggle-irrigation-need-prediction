@@ -1,0 +1,6 @@
+.venv/
+catboost_info/
+__pycache__/
+train.csv
+test.csv
+submission.csv
